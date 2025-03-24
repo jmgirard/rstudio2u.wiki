@@ -1,10 +1,10 @@
-## Step 0: Setup
+# Step 0: Setup
 
 ```powershell
 echo <github-personal-access-token> | docker login ghcr.io -u <github-username> --password-stdin
 ```
 
-## Step 1: Build on Mac (Apple Silicon) for linux/arm64
+# Step 1: Build on Mac (Apple Silicon) for linux/arm64
 
 ```sh
 VER="noble"
@@ -14,7 +14,7 @@ docker tag jmgirard/rstudio2u:${VER}-arm64 ghcr.io/jmgirard/rstudio2u:${VER}-arm
 docker push ghcr.io/jmgirard/rstudio2u:${VER}-arm64
 ```
 
-## Step 2: Build on Windows for linux/amd64
+# Step 2: Build on Windows for linux/amd64
 
 ```powershell
 $VER = "noble"
