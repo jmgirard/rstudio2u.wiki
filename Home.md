@@ -4,7 +4,7 @@
 echo <github-personal-access-token> | docker login ghcr.io -u <github-username> --password-stdin
 ```
 
-# Step 1: Build on Mac (Apple Silicon) for linux/arm64
+## Step 1: Build on Mac (Apple Silicon) for linux/arm64
 
 ```sh
 VER="noble"
