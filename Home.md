@@ -7,11 +7,11 @@ echo <github-personal-access-token> | docker login ghcr.io -u <github-username> 
 ## Build on Windows for linux/amd64
 
 ```powershell
-$VER="noble"
-docker build --no-cache -f ${VER}.Dockerfile -t jmgirard/rstudio2u:${VER}-amd64 .
-docker push jmgirard/rstudio2u:${VER}-amd64
-docker tag jmgirard/rstudio2u:${VER}-amd64 ghcr.io/jmgirard/rstudio2u:${VER}-amd64
-docker push ghcr.io/jmgirard/rstudio2u:${VER}-amd64
+$VER = "noble"
+docker build --no-cache -f "$VER.Dockerfile" -t "jmgirard/rstudio2u:$VER-amd64" .
+docker push "jmgirard/rstudio2u:$VER-amd64"
+docker tag "jmgirard/rstudio2u:$VER-amd64" "ghcr.io/jmgirard/rstudio2u:$VER-amd64"
+docker push "ghcr.io/jmgirard/rstudio2u:$VER-amd64"
 ```
 
 # Build on Mac (Apple Silicon) for linux/arm64
