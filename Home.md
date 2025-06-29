@@ -1,5 +1,7 @@
 # Step 0: Setup
 
+[Github > Settings > Developer Settings > Personal access tokens > Tokens (classic)](https://github.com/settings/tokens)
+
 ```powershell
 echo <github-personal-access-token> | docker login ghcr.io -u <github-username> --password-stdin
 ```
